@@ -41,6 +41,7 @@ images[0].save(output_path)
 print(f"Image sauvegardée : {output_path}")
 
 # 6. Optimisation scan
+#  ..
 resized = images[0].resize((256, 256))
 resized.save("outputs/qr_code_small.png")
 
